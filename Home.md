@@ -10,7 +10,8 @@
     - CMakeLists.txt and CMakePresets.json updated to build either vtk-6.1 or vtk-9.1
     - Added preprocessor directives to handle differences between VTK versions (`VTK_MAJOR_VERSION`, `VTK_MINOR_VERSION`)
     - Added preprocessor definition (`MV_USE_VTKMFCWINDOW`) to use `vtkMFCWindow` class
-    - Fixed [MODFLOW-USGS/modelview-mf6#48](https://github.com/MODFLOW-USGS/modelviewer-mf6/issues/48)    
+    - Reimplemented 'Export As Bmp...', 'Export Animation...', and 'Copy Display To Clipboard'
+    - Fixed [MODFLOW-USGS/modelview-mf6#48](https://github.com/MODFLOW-USGS/modelviewer-mf6/issues/48)
 
 * Convert to Qt
 
